@@ -4,6 +4,7 @@ SERVICIOS = {
     "Cambio de aceite": 35000,
     "Ajuste de frenos": 25000,
     "Revision general": 45000,
+    "Lavado de moto": 15000,
 }
 
 
